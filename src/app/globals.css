@@ -32,3 +32,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
  .top-shell { border-radius: 0 0 20px 20px; }
  .hero-image { background-position: 67% center; }
 }
+
+@theme inline {
+ --color-line: #e8ebf1; --color-page: #ffffff; --color-panel: #f7f8fb; --color-header: #ffffff; --color-content: #172033; --color-muted: #667085; --color-accent: #0b1f4d; --color-on-accent: #ffffff;
+}
+@media (prefers-reduced-motion: reduce) { html {scroll-behavior:auto;} }
