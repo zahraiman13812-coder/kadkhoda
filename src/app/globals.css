@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  --navy: #0b1f4d;
+  --navy-deep: #071634;
+  --navy-soft: #243b6b;
+  --page: #ffffff;
+  --surface: #f7f8fb;
+  --line: #e8ebf1;
+  --muted: #778196;
+  --accent: #c7a56a;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--page); color: #172033; font-family: 'Vazirmatn', Tahoma, sans-serif; }
+button, input { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+::selection { background: #dce5f6; color: var(--navy); }
+.container { width: min(1440px, calc(100% - 48px)); margin-inline: auto; }
+.top-shell { border-radius: 0 0 28px 28px; box-shadow: 0 12px 34px rgba(10, 25, 55, .09); position: relative; z-index: 20; background: #fff; }
+.search-input::placeholder { color: #9299a7; }
+.category-track { scrollbar-width: none; }
+.category-track::-webkit-scrollbar { display: none; }
+.hero-image { background-color: #e8e1d8; background-image: linear-gradient(90deg, rgba(247,244,239,.98) 0%, rgba(247,244,239,.82) 45%, rgba(247,244,239,.03) 100%), url('/images/fashion-hero.jpg'); background-repeat: no-repeat; background-size: 100% 100%, auto 100%; background-position: center, right center; }
+.hero-dots button { width: 9px; height: 9px; border-radius: 99px; border: 1px solid var(--navy); transition: all .2s; }
+.hero-dots button[aria-current="true"] { width: 22px; background: var(--navy); }
+.category-ring { box-shadow: inset 0 0 0 1px #e9edf4; }
+.product-image { background: linear-gradient(145deg,#f4f5f8,#e9edf3); }
+@media (max-width: 767px) {
+ .container { width: min(calc(100% - 28px), 600px); }
+ .top-shell { border-radius: 0 0 20px 20px; }
+ .hero-image { background-position: 67% center; }
+}
